@@ -4,6 +4,7 @@ Segundo dados de CFM, atualmente, há mais de 391 milhões de indivíduos que ap
 ### 2. A razão ou justificativa para esta demanda
 
 ### 3. A descrição sucinta do produto de software que será produzido
+O software produzido será uma extensão para navegador com o objetivo de alterar a disposição de cores dentro da página web, a fim de auxiliar pessoas com um grau qualquer de daltonismo.
 
 ### 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto
 ### 5. Quais as principais etapas necessárias para construir este produto
