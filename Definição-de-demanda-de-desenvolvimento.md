@@ -1,9 +1,12 @@
 # Questões 
 ### 1. O problema ou oportunidade percebida
-Segundo dados de CFM, atualmente, há mais de 391 milhões de indivíduos que apresentam algum tipo de daltonismo. E com a crescente necessidade da participação na era digital, é de grande importância prover acessibilidade a todos os grupos de pessoas.
+Por conta da crescente integração da população na era digital, cada vez mais questões que residiam apenas no mundo real passam a ter relevância no mundo virtual. A acessibilidade digital é imperativa no contexto atual global, visto que tem como objetivo inserir os mais diversos grupos na Internet de forma que todos tenham a mesma oportunidade de participação e atuação, sem o usuário seja prejudicado por conta de sua condição.
+
+Apesar de já existirem tecnologias assistivas que tornam possível a participação de uma série de grupos na Web, como leitores de telas e de texto, diferentes tamanhos de fontes e uso de legendas em fotos e vídeos, ainda existe a carência de recursos que agreguem a comunidade daltônica. 
+
 
 ### 2. A razão ou justificativa para esta demanda
-Com uma grande quantidade de indivíduos que apresentam esta condição, deve-se pensar em opções de acessibilidade durante o processo de criação de websites para inclusão destes, porém isso ainda não é uma realidade.
+Segundo dados do CFM (Conselho Federal de Medicina), atualmente, há mais de 391 milhões de indivíduos que apresentam algum tipo de daltonismo no mundo. Com esta grande quantidade de indivíduos, deve-se pensar em opções de acessibilidade durante o processo de criação de websites para inclusão deles, porém isso ainda não é uma realidade.
 
 ### 3. A descrição sucinta do produto de software que será produzido
 O software produzido será uma extensão para navegador com o objetivo de alterar a disposição de cores dentro da página web, a fim de auxiliar pessoas com um grau qualquer de daltonismo.
