@@ -1,7 +1,7 @@
-# Plugin de acessibilidade para para portadores de daltonismo
+# Plugin de Acessibilidade para para Portadores de Daltonismo
 
 ## Membros do grupo
-|Nome|TIA|email|
+|Nome|TIA|Email|
 |---|---|---|
 |Guilherme de Souza Valente | 32034008 | gsvalente077@gmail.com |
 |Guilherme Guimarães Chiarelli | 32036647 | guigui.dichiare@gmail.com |
