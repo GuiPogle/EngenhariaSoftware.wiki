@@ -1,4 +1,4 @@
-# Plugin de Acessibilidade para para Portadores de Daltonismo
+# Plugin de Acessibilidade para Portadores de Daltonismo
 
 ## Membros do grupo
 |Nome|TIA|Email|
