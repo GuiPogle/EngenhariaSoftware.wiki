@@ -1,3 +1,5 @@
+# Levantamento de Requisitos 
+
 ### Lista individual dos integrantes 
 
 |Nome|Link|
@@ -12,3 +14,13 @@
 ***
 
 ### Lista de Requisitos
+
+Analisando a lista gerada por cada integrante do grupo, concluímos que...
+
+| Núm. | Descrição | Classificação  | Dependência  | Esforço | Relevância  | Risco |
+| --- | --- | --- | --- | --- | --- | --- |
+| RQ1: |  |  |  |  |  |  |
+| RQ2: |  |  |  |  |  |  |
+| RQ3: |  |  |  |  |  |  |
+| RQ4: |  |  |  |  |  |  |
+| RQ5: |  |  |  |  |  |  |
