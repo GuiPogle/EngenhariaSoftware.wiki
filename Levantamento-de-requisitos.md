@@ -1,4 +1,4 @@
-# Levantamento de Requisitos 
+# Artefatos gerados
 
 ### Lista individual dos integrantes 
 
