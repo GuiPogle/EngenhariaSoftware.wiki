@@ -2,7 +2,7 @@
 
 ### Lista individual dos integrantes 
 
-|Nome|Link|
+|Nome|Lista|
 |---|---|
 |Guilherme de Souza Valente | [Lista 1](https://github.com/GuiPogle/EngenhariaSoftware/wiki/Levantamentos-(Guilherme-de-Souza-Valente))  |
 |Guilherme Guimarães Chiarelli | [Lista 2](https://github.com/GuiPogle/EngenhariaSoftware/wiki/Levantamentos-(Guilherme-Guimar%C3%A3es-Chiarelli))  |
