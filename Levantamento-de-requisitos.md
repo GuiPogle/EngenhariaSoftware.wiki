@@ -15,7 +15,7 @@
 
 ### Lista de Requisitos
 
-Analisando a lista gerada por cada integrante do grupo, concluímos que...
+Analisando a lista gerada por cada integrante do grupo, concluímos que:
 
 | Núm. | Descrição | Classificação  | Dependência  | Esforço | Relevância  | Risco |
 | --- | --- | --- | --- | --- | --- | --- |
