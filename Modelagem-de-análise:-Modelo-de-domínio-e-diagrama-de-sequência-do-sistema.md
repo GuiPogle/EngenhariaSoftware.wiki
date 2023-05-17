@@ -1,5 +1,7 @@
 ## Modelo de Domínio
-O diagrama a seguir foi feito no StarUML.
+|![image](https://github.com/GuiPogle/EngenhariaSoftware/assets/84653771/d69412a2-f4c3-4f3d-98f6-6c69d7ceeb48)|
+|:--:|
+|_Feito no StarUML._|
 
 
 ## Casos de Uso e Especificações de Casos de Uso
