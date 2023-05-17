@@ -12,7 +12,10 @@
 |_Feito no StarUML._|
 
 
-_**Especificação de Caso de Uso**_
+
+
+
+_**1. Especificação de Caso de Uso e Fluxo Principal**_
 | Nome | Descrição |  
 | --- | --- | 
 | Identificador: | UC01 | 
@@ -22,6 +25,15 @@ _**Especificação de Caso de Uso**_
 | Pré-Condição: | O usuário deve ter instalado em seu navegador a extensão _Recolor_. |  
 | Pós-Condição: | As cores do navegador foram alteradas de acordo com as necessidades do usuário. |  
 
+| Ação Ator | Ação Sistema | 
+| --- | --- | 
+| 1. O usuário seleciona o tipo de daltonismo na extensão. |  |  
+|  | 2. O sistema altera as cores do navegador em que está instalado, de acordo com a seleção do tipo de daltonismo. |  
+
+
+
+
+_**2. Especificação de Caso de Uso e Fluxo Principal**_
 | Nome | Descrição |  
 | --- | --- | 
 | Identificador: | UC02 | 
@@ -31,18 +43,10 @@ _**Especificação de Caso de Uso**_
 | Pré-Condição: | O usuário deve ter instalado em seu navegador a extensão _Recolor_ e ter selecionado o tipo de daltonismo. |  
 | Pós-Condição: | As cores do navegador foram alteradas de acordo com as necessidades do usuário. | 
 
-_**Fluxo Principal**_
-
 | Ação Ator | Ação Sistema | 
 | --- | --- | 
-| 1. O usuário seleciona o tipo de daltonismo na extensão. |  |  
-|  | 2. O sistema altera as cores do navegador em que está instalado, de acordo com a seleção do tipo de daltonismo. |  
-
-
-| Ação Ator | Ação Sistema | 
-| --- | --- | 
-| 3. O usuário refina as cores alteradas, calibrando-as. |  |  
-|  | 4. O sistema registra as alterações nas cores e as atualiza no navegador. Caso de uso encerrado. |  
+| 1. O usuário refina as cores alteradas, calibrando-as. |  |  
+|  | 2. O sistema registra as alterações nas cores e as atualiza no navegador. Caso de uso encerrado. |  
  
 
 ## Diagrama de Sequência
