@@ -13,17 +13,26 @@
 
 
 _**Especificação de Caso de Uso**_
-
 | Nome | Descrição |  
 | --- | --- | 
 | Identificador: | UC01 | 
-| Nome: | Implementar cores adaptadas ao navegador |  
+| Nome: | Selecionar o tipo de daltonismo |  
 | Atores: | Usuário |  
-| Sumário: | Para que as cores adaptadas sejam implementadas, o usuário realiza as operações de configuração necessárias, como a inserção do tipo de daltonismo e calibração das cores. |  
+| Sumário: | Para que as cores adaptadas sejam implementadas, o usuário realiza a seleção do tipo de daltonismo. |  
 | Pré-Condição: | O usuário deve ter instalado em seu navegador a extensão _Recolor_. |  
 | Pós-Condição: | As cores do navegador foram alteradas de acordo com as necessidades do usuário. |  
 
+| Nome | Descrição |  
+| --- | --- | 
+| Identificador: | UC02 | 
+| Nome: | Calibrar cores |  
+| Atores: | Usuário |  
+| Sumário: | Após a seleção do tipo de daltonismo, as cores podem ser calibradas pelo usuário conforme haja necessidade.  |  
+| Pré-Condição: | O usuário deve ter instalado em seu navegador a extensão _Recolor_ e ter selecionado o tipo de daltonismo. |  
+| Pós-Condição: | As cores do navegador foram alteradas de acordo com as necessidades do usuário. | 
+
 _**Fluxo Principal**_
+
 | Ação Ator | Ação Sistema | 
 | --- | --- | 
 | 1. O usuário seleciona o tipo de daltonismo na extensão. |  |  
