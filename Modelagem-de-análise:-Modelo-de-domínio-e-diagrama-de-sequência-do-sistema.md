@@ -1,32 +1,35 @@
-### Casos de Uso
+## Modelo de Domínio
+O diagrama a seguir foi feito no StarUML.
 
-***
 
-### Especificação do Caso de Uso Principal
+## Casos de Uso e Especificações de Casos de Uso
+### _**Casos de Uso**_
+ 
+|![image](https://github.com/GuiPogle/EngenhariaSoftware/assets/84653771/c529106e-460f-42a6-9de0-f1a593542ff0)|
+|:--:|
+|_Feito no StarUML._|
 
-Especificação de Caso de Uso
-| | | 
+
+_**Especificação de Caso de Uso**_
+
+| Nome | Descrição |  
 | --- | --- | 
-| Identificador: |  |  
-| Nome: |  |  
-| Atores: |  |  
-| Sumário: |  |  
-| Pré-Condição: |  |  
-| Pós-Condição: |  |  
+| Identificador: | UC01 | 
+| Nome: | Implementar cores adaptadas ao navegador |  
+| Atores: | Usuário |  
+| Sumário: | Para que as cores adaptadas sejam implementadas, o usuário realiza as operações de configuração necessárias, como a inserção do tipo de daltonismo e calibração das cores. |  
+| Pré-Condição: | O usuário deve ter instalado em seu navegador a extensão _Recolor_. |  
+| Pós-Condição: | As cores do navegador foram alteradas de acordo com as necessidades do usuário. |  
 
-### Fluxo Principal
-
-Fluxo Principal
+_**Fluxo Principal**_
 | Ação Ator | Ação Sistema | 
 | --- | --- | 
-|  |  |  
-|  |  |  
-|  |  |  
-|  |  |  
-|  |  |  
+| 1. O usuário seleciona o tipo de daltonismo na extensão. |  |  
+|  | 2. O sistema altera as cores do navegador em que está instalado, de acordo com a seleção do tipo de daltonismo. |  
+| 3. O usuário calibra a assertividade das cores. |  |  
+|  | 4. O sistema registra as alterações nas cores e as atualiza no navegador. Caso de uso encerrado. |  
+ 
 
-### Diagrama de Sequência
+## Diagrama de Sequência
 O diagrama a seguir foi feito no StarUML.
 
-### Diagrama de Domínio
-O diagrama a seguir foi feito no StarUML.
