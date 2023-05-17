@@ -26,7 +26,7 @@ _**Fluxo Principal**_
 | --- | --- | 
 | 1. O usuário seleciona o tipo de daltonismo na extensão. |  |  
 |  | 2. O sistema altera as cores do navegador em que está instalado, de acordo com a seleção do tipo de daltonismo. |  
-| 3. O usuário calibra a assertividade das cores. |  |  
+| 3. O usuário refina as cores alteradas, calibrando-as. |  |  
 |  | 4. O sistema registra as alterações nas cores e as atualiza no navegador. Caso de uso encerrado. |  
  
 
