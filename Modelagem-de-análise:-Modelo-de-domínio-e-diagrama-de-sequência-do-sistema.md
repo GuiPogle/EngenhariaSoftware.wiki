@@ -50,5 +50,7 @@ _**2. Especificação de Caso de Uso e Fluxo Principal**_
  
 
 ## Diagrama de Sequência
-O diagrama a seguir foi feito no StarUML.
+|![diagrama_seq_tg3](https://github.com/GuiPogle/EngenhariaSoftware/assets/110985632/70eae2d1-86f1-443d-8443-b7e983c19630)|
+| --- |
+|O diagrama a seguir foi feito no StarUML.|
 
